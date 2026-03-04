@@ -1,1 +1,40 @@
 /*  your css code here. If applicable */
+body{
+    margin:0;
+    display:flex;
+}
+
+nav{
+    width:16.66%;
+    background:#D7E8D4;
+    padding:1em;
+}
+
+main{
+    width:83.34%;
+    display:flex;
+    flex-direction:column;
+}
+
+header,footer{
+    background:yellowgreen;
+    height:20vh;
+    padding:1em;
+}
+
+.content{
+    display:flex;
+    width:80vw;
+}
+
+article{
+    width:75%;
+    min-height:60vh;
+    padding:1em;
+}
+
+aside{
+    width:25%;
+    padding:1em;
+	background-color:#e8e2c8;
+}
